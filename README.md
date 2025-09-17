@@ -2,7 +2,7 @@
 
 This project is a custom Shopify section that displays a grid of products from a selected collection. It was built as a demonstration of proficiency in Shopify Liquid, theme architecture, and modern front-end practices.
 
-### **Link and Password**
+### **Links and Password**
 1.  **Preview Link:** 
 ```
 https://demo-ansh-32.myshopify.com/
@@ -10,6 +10,10 @@ https://demo-ansh-32.myshopify.com/
 2.  **Store Password:** 
 ```
 @Ansh32
+```
+3. **Code Link:**
+```
+https://github.com/AnshpreetSingh32/shopify-dawn_demo.git
 ```
 
 ### **What Was Built**
